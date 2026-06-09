@@ -1,0 +1,17 @@
+.navbar-top {
+  height: 60px;
+  background: #1e1b4b;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  .brand-icon {
+    width: 32px; height: 32px;
+    background: #6366f1;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: .95rem;
+    margin-right: .25rem;
+  }
+}

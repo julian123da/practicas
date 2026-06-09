@@ -1,0 +1,25 @@
+<div class="task-card card border-0 shadow-sm mb-3">
+  <div class="card-body">
+    <div class="d-flex justify-content-between align-items-start mb-2">
+      <h6 class="fw-semibold mb-0">{{task().title}}</h6>
+      <button class="btn btn-sm btn-outline-danger border-0 rounded-circle"
+              (click)="deleted.emit(task().id)" title="Eliminar">
+        <i class="bi bi-trash3"></i>
+      </button>
+    </div>
+    <p class="text-muted mb-3" style="font-size:.83rem">{{task().description}}</p>
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <div class="d-flex gap-2">
+        <span class="badge rounded-pill" [class]="'bg-' + priorityClass()">{{task().priority}}</span>
+        <span class="badge rounded-pill" [class]="'bg-' + statusClass()">{{task().status}}</span>
+      </div>
+      <select class="form-select form-select-sm w-auto"
+        [value]="task().status"
+        (change)="statusChanged.emit({ id: task().id, status: $any($event.target).value })">
+        @for (s of statuses; track s) {
+          <option [value]="s">{{s}}</option>
+        }
+      </select>
+    </div>
+  </div>
+</div>

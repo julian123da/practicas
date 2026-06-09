@@ -1,0 +1,25 @@
+<aside class="sidebar d-flex flex-column py-4 px-3">
+  <div class="brand mb-4 px-2 d-flex align-items-center gap-2">
+    <div class="brand-icon"><i class="bi bi-kanban-fill"></i></div>
+    <div>
+      <div class="text-white fw-bold" style="font-size:.9rem">TaskFlow</div>
+      <div style="font-size:.7rem;color:#818cf8">Gestión de tareas</div>
+    </div>
+  </div>
+
+  <nav class="flex-grow-1">
+    <div class="nav-label px-2 mb-2">MENÚ</div>
+    @for (link of links; track link.route) {
+      <a [routerLink]="link.route" routerLinkActive="active"
+         class="nav-item d-flex align-items-center gap-3 px-3 py-2 mb-1 rounded">
+        <i class="bi {{link.icon}} fs-5"></i>
+        <span>{{link.label}}</span>
+      </a>
+    }
+  </nav>
+
+  <div class="sidebar-footer px-2 pt-3">
+    <i class="bi bi-circle-fill me-2" style="font-size:.4rem;color:#22c55e"></i>
+    <span>Conectado</span>
+  </div>
+</aside>

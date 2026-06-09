@@ -1,0 +1,45 @@
+.sidebar {
+  width: 230px;
+  min-height: 100vh;
+  background: #1e1b4b;
+  flex-shrink: 0;
+
+  .brand-icon {
+    width: 36px; height: 36px;
+    background: #6366f1;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 1.1rem;
+  }
+
+  .nav-label {
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    color: #6366f1;
+  }
+
+  .nav-item {
+    text-decoration: none;
+    color: #a5b4fc;
+    font-size: .88rem;
+    transition: background .15s, color .15s;
+
+    &:hover {
+      background: rgba(99,102,241,.18);
+      color: #fff;
+    }
+
+    &.active {
+      background: #6366f1;
+      color: #fff;
+      font-weight: 600;
+    }
+  }
+
+  .sidebar-footer {
+    border-top: 1px solid rgba(255,255,255,.08);
+    font-size: .78rem;
+    color: #818cf8;
+  }
+}

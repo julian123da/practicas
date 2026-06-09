@@ -1,0 +1,23 @@
+<form (ngSubmit)="submit()" class="row g-3 align-items-end">
+  <div class="col-12 col-md-5">
+    <label class="form-label fw-medium">Título</label>
+    <input class="form-control" placeholder="Ej: Revisar diseño" [(ngModel)]="form.title" name="title" required>
+  </div>
+  <div class="col-12 col-md-4">
+    <label class="form-label fw-medium">Descripción</label>
+    <input class="form-control" placeholder="Opcional" [(ngModel)]="form.description" name="description">
+  </div>
+  <div class="col-6 col-md-2">
+    <label class="form-label fw-medium">Prioridad</label>
+    <select class="form-select" [(ngModel)]="form.priority" name="priority">
+      @for (p of priorities; track p) {
+        <option [value]="p">{{p}}</option>
+      }
+    </select>
+  </div>
+  <div class="col-6 col-md-1">
+    <button type="submit" class="btn btn-primary w-100">
+      <i class="bi bi-plus-lg"></i>
+    </button>
+  </div>
+</form>
